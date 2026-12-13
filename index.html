@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowCastle</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='12' width='64' height='64' fill='%23313a54'/%3E%3Cpath d='M10 54V24h8v-8h8v8h4v-14h8v14h4v-8h8v8h4v30z' fill='%23d3c59d' stroke='%23565d49' stroke-width='3'/%3E%3Cpath d='M26 54V42a6 6 0 0112 0v12z' fill='%23644d3e'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game" id="game">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark"><span></span></div>
+        <div>
+          <strong>GrowCastle</strong>
+          <small>STAGE <b id="stage">12</b></small>
+        </div>
+      </div>
+      <div class="resources">
+        <div class="resource coin"><span class="coin-icon">C</span><b id="coins">248</b></div>
+        <button class="gem resource" id="gemButton" aria-label="Shop"><span class="gem-icon"></span><b id="gems">12</b></button>
+      </div>
+    </header>
+
+    <section class="battlefield" id="battlefield">
+      <div class="sky"></div>
+      <div class="cloud cloud-a"></div>
+      <div class="cloud cloud-b"></div>
+      <div class="mountains"></div>
+
+      <div class="wave-panel">
+        <span>WAVE</span>
+        <strong id="wave">3</strong>
+      </div>
+
+      <div class="castle">
+        <div class="banners"><i></i><i></i></div>
+        <div class="keep">
+          <div class="keep-roof"></div>
+          <div class="crenel c1"></div><div class="crenel c2"></div><div class="crenel c3"></div>
+          <div class="window"><span></span></div>
+          <div class="wall-side"></div>
+        </div>
+        <div class="tower tower-left">
+          <div class="tower-roof"></div>
+          <div class="merlon m1"></div><div class="merlon m2"></div>
+          <div class="tower-door"></div>
+        </div>
+        <div class="tower tower-right">
+          <div class="tower-roof"></div>
+          <div class="merlon m1"></div><div class="merlon m2"></div>
+          <div class="tower-door"></div>
+        </div>
+        <div class="castle-wall">
+          <div class="wall-block b1"></div><div class="wall-block b2"></div><div class="wall-block b3"></div>
+          <div class="wall-block b4"></div>
+        </div>
+        <div class="gate"><div class="gate-bars"></div></div>
+        <div class="archer archer-1"><div class="head"></div><div class="bow"></div></div>
+        <div class="archer archer-2"><div class="head"></div><div class="bow"></div></div>
+        <div class="archer archer-3"><div class="head"></div><div class="bow"></div></div>
+      </div>
+
+      <div class="ground">
+        <div class="grass g1"></div><div class="grass g2"></div><div class="grass g3"></div>
+        <div class="rock r1"></div><div class="rock r2"></div>
+      </div>
+
+      <div class="enemy enemies" id="enemies">
+        <div class="enemy goblin e1"><div class="enemy-head"><i></i></div><div class="enemy-body"></div><div class="club"></div><div class="hp"><span></span></div></div>
+        <div class="enemy goblin e2"><div class="enemy-head"><i></i></div><div class="enemy-body"></div><div class="club"></div><div class="hp"><span></span></div></div>
+        <div class="enemy goblin e3"><div class="enemy-head"><i></i></div><div class="enemy-body"></div><div class="club"></div><div class="hp"><span></span></div></div>
+      </div>
+
+      <div class="castle-health">
+        <div class="health-icon"></div>
+        <div class="health-track"><span id="castleHp"></span></div>
+        <b id="healthText">1,850</b>
+      </div>
+
+      <button class="speed" id="speedButton" aria-label="Change speed"><span>▶</span><b>×1</b></button>
+    </section>
+
+    <section class="controls">
+      <button class="control upgrade" id="upgradeButton">
+        <span class="icon hammer">↟</span>
+        <span><small>UPGRADE</small><b>Castle</b></span>
+        <span class="price"><i>●</i> 120</span>
+      </button>
+
+      <button class="attack" id="attackButton" aria-label="Attack">
+        <span class="sword">⚔</span>
+        <b>ATTACK</b>
+      </button>
+
+      <button class="control hero" id="heroButton">
+        <span class="icon helmet">♟</span>
+        <span><small>HERO</small><b>Lv. 8</b></span>
+        <span class="price"><i>◆</i> 8</span>
+      </button>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Castle upgraded!</div>
+  <script src="script.js"></script>
+</body>
+</html>
